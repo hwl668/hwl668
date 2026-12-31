@@ -77,4 +77,4 @@
 
 <!-- activity:end -->
 
-<p align="center"><a href="https://github.com/Pranesh-2005/github-readme-stats-fast"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=hwl668&amp;show_icons=true&amp;rank_icon=github&amp;cache_seconds=43200&amp;disable_animations=true&amp;theme=github_dark&amp;border_color=373E47"><img src="https://github-readme-stats-fast.vercel.app/api?username=hwl668&amp;show_icons=true&amp;rank_icon=github&amp;cache_seconds=43200&amp;disable_animations=true" width="520" alt="HWL668’s GitHub stats"></picture></a></p>
+<p align="center"><a href="https://github.com/Pranesh-2005/github-readme-stats-fast"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"><img src="./assets/stats.svg" width="520" alt="HWL668’s GitHub stats"></picture></a></p>
